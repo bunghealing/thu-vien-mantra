@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Thư viện Mantra</title>
+<link rel="preload" href="chu/bvp-vietnamese-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="chu/bry-vietnamese-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="bieu-tuong/192.png"><link rel="apple-touch-icon" href="bieu-tuong/180.png">
+<meta name="theme-color" content="#FCFBFA"><meta name="format-detection" content="telephone=no"><meta name="apple-mobile-web-app-title" content="Mantra">
+<style>
+@font-face{font-family:'Be Vietnam Pro';font-weight:400;font-display:swap;src:url(chu/bvp-vietnamese-400.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-weight:500;font-display:swap;src:url(chu/bvp-vietnamese-500.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-weight:600;font-display:swap;src:url(chu/bvp-vietnamese-600.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Brygada 1918';font-weight:400;font-style:normal;font-display:swap;src:url(chu/bry-vietnamese-400-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Brygada 1918';font-weight:400;font-style:italic;font-display:swap;src:url(chu/bry-vietnamese-400-italic.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Brygada 1918';font-weight:500;font-style:italic;font-display:swap;src:url(chu/bry-vietnamese-500-italic.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-weight:400;font-display:swap;src:url(chu/bvp-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Be Vietnam Pro';font-weight:500;font-display:swap;src:url(chu/bvp-latin-500.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Be Vietnam Pro';font-weight:600;font-display:swap;src:url(chu/bvp-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Brygada 1918';font-weight:400;font-style:normal;font-display:swap;src:url(chu/bry-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Brygada 1918';font-weight:400;font-style:italic;font-display:swap;src:url(chu/bry-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Brygada 1918';font-weight:500;font-style:italic;font-display:swap;src:url(chu/bry-latin-500-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<style>
+/* Xanh rừng là màu chính: tiêu đề, menu, nút, chân trang. Nâu chỉ dùng cho nhãn nhỏ và ghi chú. Bảy màu luân xa dùng để nhận nhóm. Giữ nền sáng ở cả hai chế độ theo yêu cầu. */
+:root{color-scheme:light;--le:max(5vw,18px,(100vw - 1240px)/2);--bg:#FCFBFA;--ink:#20372A;--rung:#0F4A2A;--nau:#7A4A24;--soft:#7A5F49;--line:#E2DDD5;--brand:#00642D;--kem:#FFFDF6;--ti:'Brygada 1918',Georgia,serif;--em:cubic-bezier(.2,.7,.2,1);
+--hat:url(hat.png)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Be Vietnam Pro',system-ui,sans-serif; overflow-x:clip;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}main{flex:1 0 auto;width:100%}
+h1,h2,h3{font-family:var(--ti);font-weight:400;line-height:1.12;margin:0;color:var(--rung);text-wrap:balance}h1{font-size:clamp(36px,5.2vw,58px)}h2{font-size:clamp(27px,3.2vw,38px)}
+p{margin:0;text-wrap:pretty}.chu p{max-width:62ch}a{color:var(--brand);text-underline-offset:4px;text-decoration-thickness:1px}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+a,button{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px}[hidden]{display:none!important}
+.band{padding:clamp(40px,6vw,80px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+.nut{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:1.5px solid var(--brand);background:var(--brand);color:#fff;text-decoration:none;font-weight:500;border-radius:6px;transition:background .18s,color .18s,scale .18s var(--em)}
+.nut:hover{background:#004E23}.nut.nhe{background:transparent;color:var(--brand)}.nut.nhe:hover{background:#E6F0E8}.nut.nhe[aria-pressed=true]{background:#E6F0E8}
+.nut:active,.chon button:active,.tam a:active,.play:active{scale:.965}.nho{font-size:14px;color:var(--soft)}
+.anh{display:grid;place-items:center;aspect-ratio:1;border-radius:6px;overflow:hidden;background:var(--hat),radial-gradient(circle at 50% 50%,var(--m) 0 34%,var(--n) 96%);background-blend-mode:soft-light,normal}
+.anh svg,.ky{width:62%;height:62%;fill:var(--kem);display:block;transition:scale .5s var(--em)}
+@media(max-width:620px){h1{font-size:34px}h2{font-size:27px}.band{padding:34px 18px}.can ul,.tam{margin-top:20px}.nghe .in{gap:16px}}
+/* Chuyển trang */
+header{view-transition-name:dau}
+::view-transition-group(*){animation-duration:.42s;animation-timing-function:cubic-bezier(.3,.7,.1,1)}
+::view-transition-old(root){animation:mo .16s ease-in both}::view-transition-new(root){animation:hien .34s .08s ease-out both}
+@keyframes mo{to{opacity:0}}@keyframes hien{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;gap:8px 24px;padding:10px var(--le);border-bottom:1px solid var(--line)}
+header img{display:block;width:108px;height:48px}#nav{display:flex;gap:2px;margin-left:auto}
+#nav a{padding:11px 11px;text-decoration:none;font-size:15px;color:var(--rung);position:relative}#nav a::after{content:'';position:absolute;inset:auto 11px 6px;height:2px;background:var(--brand);scale:0 1;transform-origin:left;transition:scale .28s var(--em)}
+#nav a:hover::after,#nav a[aria-current]::after{scale:1}#nav a[aria-current]{color:var(--brand);font-weight:500}#menu{display:none;margin-left:auto;min-height:44px;padding:0 16px}
+@media(max-width:940px){#menu{display:inline-flex}#nav{display:none;position:absolute;inset:100% 0 auto;margin:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(5vw,18px) 16px}#nav.mo{display:flex}#nav a{padding:13px 0;font-size:17px;border-top:1px solid var(--line)}#nav a:first-child{border:0}#nav a::after{display:none}}
+#thanh{display:none}
+@media(max-width:940px){
+#thanh{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;inset:auto 0 0;z-index:6;background:var(--bg);border-top:1px solid var(--line);padding:4px max(6px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(6px,env(safe-area-inset-left));view-transition-name:day}
+#thanh a{display:grid;justify-items:center;align-content:center;gap:2px;min-height:56px;text-decoration:none;color:var(--soft);font-size:12px;line-height:1.3}
+#thanh svg{width:30px;height:30px;fill:currentColor}#thanh a[aria-current]{color:var(--brand);font-weight:600}#thanh a:active svg{scale:.9}
+footer{padding-bottom:calc(92px + env(safe-area-inset-bottom))!important}
+header{padding-block:6px}header img{width:95px;height:42px}
+}
+</style>
+<header><a href="#trang-chu" aria-label="BỤNG Healing, về trang chủ"><img src="logo.png" alt="BỤNG Healing" width="108" height="48"></a>
+<button id="menu" class="nut nhe" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Chính"><a href="#trang-chu">Trang chủ</a><a href="#goi-y">Gợi ý hôm nay</a><a href="#thu-vien">Thư viện</a><a href="#chuoi">Chuỗi mantra</a><a href="#huong-dan-mantra">Hướng dẫn mantra</a><a href="#huong-dan-su-dung">Hướng dẫn sử dụng</a></nav></header>
+<nav id="thanh" aria-label="Lối tắt"><a href="#trang-chu" data-i="cay-doi">Trang chủ</a><a href="#goi-y" data-i="trai-tim">Gợi ý</a><a href="#thu-vien" data-i="xoan-oc">Thư viện</a><a href="#chuoi" data-i="song">Chuỗi</a><a href="#da-luu" data-i="ngoi-sao">Đã lưu</a></nav>
+<main id="main">
+
+<section id="v-trang-chu">
+<style>
+.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(660px,80vh);align-items:center}
+.hero .chu{padding:48px 0 56px var(--le);position:relative;z-index:1;display:grid;gap:22px;justify-items:start}
+.hao{position:relative;align-self:stretch;min-height:420px}
+.hao i{position:absolute;left:46%;top:50%;width:max(118%,760px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:var(--hat),radial-gradient(circle closest-side,#F4938C 0 10%,#F0A06B 22%,#F3C465 33%,#93C998 46%,#86C5E3 58%,#949EDF 69%,#CBA8DD 80%,#FCFBFA 100%);background-blend-mode:soft-light,normal;mask:radial-gradient(circle closest-side,#000 72%,transparent)}
+.hao svg{position:absolute;left:46%;top:50%;width:max(76%,480px);translate:-50% -50%;fill:var(--kem);overflow:visible}
+/* Xoắn ốc được vẽ một lần, từ tâm ra ngoài, theo đúng đường đi của nét; hào quang nở ra cùng lúc */
+.hao i{animation:no 3.2s cubic-bezier(.2,.6,.2,1) both}
+@keyframes no{from{opacity:.25;scale:.78}}
+.tim{display:flex;width:100%;max-width:520px;border-bottom:2px solid var(--rung)}.tim input{flex:1;border:0;background:none;padding:14px 0;font-size:18px;outline-offset:6px}.tim input::placeholder{color:var(--soft);opacity:1}
+.tim button{border:0;background:none;padding:0 4px 0 16px;font-weight:600;color:var(--brand)}
+@media(max-width:760px){.hero{min-height:0;display:flex;flex-direction:column}.hao{height:220px;min-height:0;flex:none;overflow:hidden;order:-1;width:100%;mask:linear-gradient(#000 78%,transparent)}.hao i{width:480px;top:47%;left:60%}.hao svg{width:206px;top:47%;left:60%}.hero .chu{padding:14px 18px 34px;width:100%;gap:16px}}
+</style>
+<div class="hero"><div class="chu"><h1>Thư viện mantra của cộng đồng BỤNG Healing</h1>
+<p>Tìm lời, ý nghĩa và công dụng của từng mantra trong giáo trình Kundalini Yoga, rồi hát cùng nhau.</p>
+<form class="tim" id="f-tim"><input id="q-home" type="search" placeholder="Wahe guru, chữa lành, bảo vệ…" aria-label="Tìm mantra"><button>Tìm</button></form></div>
+<div class="hao" aria-hidden="true"><i></i><svg id="xoan" viewBox="0 0 200 200"></svg></div></div>
+
+<style>
+.tam{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:22px 14px;list-style:none;margin:30px 0 0;padding:0}
+.tam a{display:grid;gap:10px;justify-items:center;text-align:center;text-decoration:none;color:var(--ink);line-height:1.3;font-size:15px;transition:scale .18s var(--em)}
+.tam .anh{width:min(100%,104px);border-radius:50%;transition:box-shadow .25s}.tam a:hover .ky{scale:1.1}.tam a[aria-current] .anh{box-shadow:0 0 0 4px var(--bg),0 0 0 7px var(--m)}.tam a[aria-current]{color:var(--rung);font-weight:600}
+@media(max-width:860px){.tam{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px}.tam a{grid-template-columns:56px minmax(0,1fr);text-align:left;justify-items:start;align-items:center;min-height:60px}.tam .anh{width:56px}}
+.can{border-top:1px solid var(--line)}.can ul{list-style:none;margin:28px 0 0;padding:0}
+.can li a{display:grid;grid-template-columns:76px minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.can .anh{width:76px;border-radius:50%}.can b{font:400 clamp(21px,2.5vw,29px)/1.15 var(--ti);color:var(--rung)}.can li a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}.can li a:hover .ky{scale:1.1}
+@media(max-width:620px){.can li a{grid-template-columns:60px minmax(0,1fr);gap:2px 16px}.can .anh{width:60px;grid-row:span 2}.can b{align-self:end}.can span{align-self:start}}
+</style>
+<style>.lagi{background:#E9F1EB}.lagi .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:36px clamp(36px,6vw,88px);align-items:start}.lagi .chu{display:grid;gap:20px;justify-items:start}.lagi .dan{font:400 clamp(20px,2.1vw,26px)/1.45 var(--ti);color:var(--rung);text-wrap:pretty}.hoi details{padding:18px 0;border-top:1px solid #C6D8CB}.hoi details:first-child{border-top:0;padding-top:4px}.hoi summary{font-weight:600;color:var(--rung);list-style:none;pointer-events:none}.hoi summary::-webkit-details-marker{display:none}.hoi p{margin-top:4px}
+@media(max-width:760px){.lagi .in{grid-template-columns:minmax(0,1fr);gap:22px}.hoi details,.hoi details:first-child{padding:0;border-top:1px solid #C6D8CB}.hoi details:last-child{border-bottom:1px solid #C6D8CB}.hoi summary{pointer-events:auto;cursor:pointer;min-height:54px;display:flex;align-items:center;justify-content:space-between;gap:16px}.hoi summary::after{content:'';flex:none;width:9px;height:9px;border:solid var(--brand);border-width:0 2px 2px 0;rotate:45deg;margin:-5px 4px 0 0;transition:rotate .25s var(--em)}.hoi [open] summary::after{rotate:225deg;margin-top:5px}.hoi p{margin:0;padding-bottom:16px}}</style>
+<div class="band lagi" id="mantra-la-gi"><div class="in"><div class="chu"><h2>Mantra là gì?</h2><p class="dan">“Man” là tâm trí, “tra” là hướng đi. Mantra là cách dùng âm thanh để dẫn hướng cho tâm trí.</p><a class="nut" href="#huong-dan-su-dung">Xem hướng dẫn dùng trang web</a></div>
+<div class="hoi"><details open><summary>Âm thanh là năng lượng</summary><p>Mọi thứ trong vũ trụ đều rung động, kể cả ý nghĩ của bạn. Khi hát mantra, bạn rung động cùng vũ trụ và thu hút những gì hòa hợp với rung động ấy.</p></details>
+<details open><summary>Điều gì làm nên sức mạnh của mantra?</summary><p>Rung động của âm thanh, ý nghĩa của lời và sự lặp lại nhịp nhàng. Mantra càng có tác dụng khi đi cùng hơi thở.</p></details>
+<details open><summary>Vì sao hát mantra có tác dụng?</summary><p>Theo Naad Yoga, khoa học về âm thanh trong yoga, trong miệng có 84 điểm phản xạ. Khi bạn hát, lưỡi chạm vào các điểm này và gửi tín hiệu lên não, nhờ đó tâm trạng và trạng thái của tâm trí thay đổi.</p></details>
+<details open><summary>Hát mantra để làm gì?</summary><p>Để làm chủ tâm trí và cảm xúc tốt hơn, để lời nói và lời cầu nguyện có sức mạnh. Khi thực hành sâu, bạn chạm tới sự tĩnh lặng bên trong, nơi có trực giác, niềm vui, lòng trắc ẩn và sự thư thái.</p></details>
+<details open><summary>Mantra có thuộc về tôn giáo nào không?</summary><p>Không. Nhiều mantra được các vị Guru đạo Sikh truyền lại, nhưng mantra là di sản chung của nhân loại, ai cũng có thể hát.</p></details></div></div></div>
+<div class="band" style="border-top:1px solid var(--line)"><div class="in"><h2>Hôm nay bạn thấy thế nào?</h2><ul class="tam" id="tam-home"></ul></div></div>
+<div class="band can"><div class="in"><h2>Tìm theo nhu cầu</h2><ul id="nhom"></ul></div></div>
+<style>.moi{background:#E9F1EB}.moi .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px;align-items:center}.moi .chu{display:grid;gap:18px;justify-items:start}@media(max-width:760px){.moi .in{grid-template-columns:minmax(0,1fr)}}</style>
+<div class="band moi"><div class="in"><div class="chu"><h2>Sadhana truyền thống</h2><p>Bảy mantra, 62 phút, hát vào sáng sớm. Mỗi con sóng là một phút.</p><a class="nut" href="#chuoi-sadhana">Mở chuỗi Sadhana</a></div><div id="song-home"></div></div></div>
+</section>
+
+<section id="v-goi-y" hidden>
+<style>.goi{display:grid;gap:14px}.kq{display:grid;gap:26px;margin-top:clamp(36px,5vw,60px);padding-top:clamp(30px,4vw,48px);border-top:1px solid var(--line);scroll-margin-top:80px}.kq ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.kq li a{display:grid;gap:12px;text-decoration:none;color:var(--ink)}.kq h3{font-size:26px;font-style:italic}.kq li a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}.kq li a:hover .ky{scale:1.06}
+@media(max-width:760px){.kq ol{grid-template-columns:minmax(0,1fr);gap:18px}.kq li a{grid-template-columns:104px minmax(0,1fr);gap:4px 16px}.kq .anh{grid-row:span 2;align-self:start}.kq h3{align-self:end}}</style>
+<div class="band"><div class="in"><div class="goi"><h1>Hôm nay bạn thấy thế nào?</h1><p>Chọn một tâm trạng gần với mình nhất. Bạn sẽ có ba mantra để thực hành.</p></div><ul class="tam" id="tam"></ul><div id="kq" class="kq" hidden aria-live="polite"></div></div></div>
+</section>
+
+<section id="v-thu-vien" hidden>
+<style>
+.loc{display:grid;gap:22px}.loc .tim{max-width:640px}.chon{display:flex;flex-wrap:wrap;gap:8px}
+.chon button{min-height:44px;border:1.5px solid var(--line);background:none;border-radius:6px;padding:0 14px;display:flex;align-items:center;gap:9px;font-size:15px;color:var(--rung);transition:background .2s,color .2s,border-color .2s,scale .18s var(--em)}.chon button::before{content:'';width:14px;height:14px;border-radius:50%;background:var(--m)}.chon button:not([style])::before{display:none}
+.chon button:hover{border-color:var(--rung)}.chon button[aria-pressed=true]{border-color:var(--rung);background:var(--rung);color:#fff}
+/* Mỗi hàng dùng chung ba dòng: hình, tên và tên thường gọi, mô tả. Nhờ vậy tên và mô tả luôn thẳng hàng. */
+.luoi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
+.the{display:grid;grid-row:span 3;grid-template-rows:subgrid;gap:0;padding-bottom:36px;text-decoration:none;color:var(--ink);align-content:start}
+.the .anh{margin-bottom:14px}.the h3{font-size:24px;font-style:italic;line-height:1.18}.the p{font-size:14.5px;margin-top:6px;line-height:1.5}
+.goi-la{font-size:14px;line-height:1.45;color:var(--nau)}.the .goi-la{display:block;margin-top:4px}.the:hover .ky{scale:1.08}.the:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+@media(max-width:860px){.luoi{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}.the{padding-bottom:28px}.the h3{font-size:20px}.the p{font-size:14px}}
+@media(max-width:620px){.luoi{grid-template-columns:minmax(0,1fr)}.the{grid-row:auto;grid-template:auto 1fr/76px minmax(0,1fr);gap:3px 16px;padding:14px 0;border-bottom:1px solid var(--line);align-items:start}.the .anh{grid-row:span 2;margin:0}.the h3{font-size:22px}.the .goi-la{margin-top:1px}.the p{font-size:15px;margin:0}.the:active{background:#F1F5F0}
+.loc{gap:14px}.loc .tim{position:sticky}.chon{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:4px 18px;scroll-padding:18px;overscroll-behavior-x:contain}.chon::-webkit-scrollbar{display:none}.chon button{flex:none;white-space:nowrap}#luoi{margin-top:8px!important}}
+</style>
+<div class="band"><div class="in"><div class="loc"><h1 id="tv-ten">Thư viện mantra</h1><div class="tim"><input id="q" type="search" placeholder="Gõ tên, lời hoặc nhu cầu" aria-label="Tìm trong thư viện"></div><div class="chon" id="chon" role="group" aria-label="Lọc theo nhu cầu"></div><p class="nho" id="dem" role="status"></p></div>
+<div class="luoi" id="luoi" style="margin-top:28px"></div><div id="trong" hidden><p id="trong-t"></p><br><button class="nut nhe" id="xoa-loc">Xem tất cả mantra</button></div></div></div>
+</section>
+
+<section id="v-mantra" hidden></section>
+<section id="v-chuoi" hidden></section>
+<style>
+.dau{background:linear-gradient(color-mix(in srgb,var(--n) 34%,var(--bg)),var(--bg));padding-bottom:clamp(28px,4vw,48px)}
+.dau .in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px 64px;align-items:center}
+.dau .chu{display:grid;gap:16px;justify-items:start}.dau h1{font-style:italic}.dau .anh{width:min(100%,380px);justify-self:end}.hd{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.dang{view-transition-name:anh}
+.than{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px 64px}
+.loi1{font:italic 500 clamp(21px,2.5vw,29px)/1.5 var(--ti);white-space:pre-line;color:var(--brand);margin:0 0 36px;max-width:none}
+.nhan{font:600 16px/1.4 'Be Vietnam Pro',system-ui,sans-serif;color:var(--nau);margin-bottom:4px}.doan{display:grid;gap:26px}.doan p+p{margin-top:6px}.doan b{font-weight:600}
+.phai{display:grid;gap:34px;align-content:start}.bai{list-style:none;margin:0;padding:0}.bai li{border-bottom:1px solid var(--line);padding:11px 0;line-height:1.45}.bai a{display:block;padding:11px 0;margin:-11px 0;text-decoration:none}.bai a:hover{text-decoration:underline}
+.nghe{border-top:1px solid var(--line)}.nghe .in{display:grid;gap:22px}.nghe h3{font-size:22px;margin-bottom:12px}
+.vd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:0;padding:0}
+.khung{aspect-ratio:16/9;border-radius:6px;overflow:hidden;position:relative;background:var(--hat),linear-gradient(120deg,var(--m),var(--n));background-blend-mode:soft-light,normal}
+.khung iframe,.khung img,.play{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}.play{background:none;padding:0;display:grid;place-items:center;transition:scale .18s var(--em)}
+.play svg{width:58px;height:58px;position:relative;transition:scale .3s var(--em)}.play:hover svg{scale:1.1}.vd p{margin-top:8px;color:var(--nau);font-weight:500}
+.sp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 20px;list-style:none;margin:0;padding:0}.sp a{display:flex;align-items:center;min-height:54px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;font-weight:500}.sp a:hover{text-decoration:underline}
+@media(max-width:760px){.dau .in,.than{grid-template-columns:minmax(0,1fr)}.dau .in{gap:18px}.dau .anh{order:-1;justify-self:start;width:112px}.sp{grid-template-columns:minmax(0,1fr)}.sp a{margin-top:-1px}
+.dau{padding-top:26px;padding-bottom:22px}.dau .chu{gap:12px;justify-items:stretch}.hd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.hd .nut:first-child{grid-column:1/-1;min-height:52px}.hd .nut{padding:0 10px}.hd .nut:last-child:nth-child(2){grid-column:1/-1}
+.than{gap:34px}.loi1{font-size:24px;margin-bottom:28px}
+.vd{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:86%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:18px;margin:0 -18px;padding:0 18px;scrollbar-width:none;overscroll-behavior-x:contain}.vd::-webkit-scrollbar{display:none}.vd li{scroll-snap-align:start}.vd li:only-child{width:calc(100vw - 36px)}}
+#di-nghe{display:none}#nghe{scroll-margin-top:60px}@media(max-width:760px){#di-nghe{display:inline-flex}}
+.tk{width:100%;border-collapse:collapse;margin-top:0}.tk th{text-align:left;font-weight:600;color:var(--nau)}.tk th,.tk td{padding:11px 20px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}.tk tbody th{font-weight:400;color:var(--ink);width:40%}
+.mau{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px}
+@media(max-width:640px){.tk thead{display:none}.tk,.tk tbody,.tk tr,.tk th,.tk td{display:block;width:auto!important}.tk tr{border-bottom:1px solid var(--line);padding:12px 0}.tk th,.tk td{border:0;padding:2px 0}.tk tbody th{font-weight:600;color:var(--nau)}}
+.ds{list-style:none;margin:0;padding:0}.ds li{display:grid;grid-template-columns:28px 84px minmax(0,1.1fr) minmax(0,1.2fr);gap:6px 22px;align-items:center;border-top:1px solid var(--line);padding:16px 0}.ds li>b{font:400 28px/1 var(--ti);color:var(--rung)}.ds .anh{width:84px}.ds a.ten{font:italic 400 clamp(20px,2.3vw,26px)/1.2 var(--ti);color:var(--rung);text-decoration:none}.ds a.ten:hover{text-decoration:underline;text-decoration-thickness:1px}
+.kinh{font:400 clamp(20px,2.1vw,24px)/1.3 var(--ti);color:var(--rung);margin-bottom:4px}.ds.ko li{grid-template-columns:84px minmax(0,1fr) minmax(0,1.4fr)}
+@media(max-width:700px){.ds li{grid-template-columns:20px 64px minmax(0,1fr);gap:6px 14px}.ds .anh{width:64px}.ds li{align-items:start}.ds li>b{padding-top:4px}.ds .anh,.ds li>b{grid-row:span 2}.ds li>:last-child{grid-column:3}.ds.ko li{grid-template-columns:64px minmax(0,1fr)}.ds.ko li>:last-child{grid-column:2}}
+</style>
+
+<style>.cach{display:grid;gap:clamp(36px,5vw,60px)}.cap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:18px 48px;border-top:1px solid var(--line);padding-top:26px}.cap dl{margin:0;display:grid;gap:20px}.cap dt{font-weight:600;color:var(--nau)}.cap dd{margin:2px 0 0}@media(max-width:700px){.cap{grid-template-columns:minmax(0,1fr)}}
+.phut{display:grid;gap:12px;margin:0;padding:0;list-style:none}.phut li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:12px}.phut b{font:400 26px/1 var(--ti);color:var(--rung)}</style>
+<section id="v-huong-dan-mantra" hidden>
+<div class="band"><div class="in cach"><div class="goi"><h1>Hướng dẫn mantra</h1><p>Mantra dùng âm thanh để dẫn hướng cho tâm trí. Nếu bạn mới bắt đầu, chỉ cần nhớ vài điều dưới đây.</p></div>
+<div class="cap"><h2>Mở đầu buổi tập</h2><dl><div><dt>Ong Namo Guru Dev Namo, ít nhất 3 lần</dt><dd>Ngồi thẳng lưng, chắp hai tay trước ngực. Hít sâu rồi ngân cả câu trong một hơi thở ra. <a href="#m-ong-namo-guru-dev-namo">Xem lời</a></dd></div><div><dt>Aad Guray Nameh, 3 lần nếu bạn muốn</dt><dd>Hát tiếp ngay sau đó để có thêm cảm giác được che chở. <a href="#m-aad-guray-nameh">Xem lời</a></dd></div></dl></div>
+<div class="cap"><h2>Ba điều cần để ý khi hát</h2><dl><div><dt>Nhịp</dt><dd>Đây là điều quan trọng nhất. Hát đều, gọn và đủ phách. Phần lớn mantra có 8 phách.</dd></div><div><dt>Lực từ bụng</dt><dd>Để âm thanh đi lên từ vùng rốn, cổ họng thả lỏng.</dd></div><div><dt>Phát âm</dt><dd>Đặt lưỡi đúng chỗ trên vòm miệng và giữ các âm dài bằng nhau. Bạn có thể nghe giọng mẫu trên <a href="https://kundaliniresearchinstitute.org/en/free-resources/" target="_blank" rel="noopener">trang của KRI</a> (cần tạo tài khoản).</dd></div></dl></div>
+<div class="cap"><h2>Nên hát bao nhiêu phút?</h2><ul class="phut"><li><b>3 phút</b><span>Bắt đầu tác động đến trường điện từ và tuần hoàn máu</span></li><li><b>11 phút</b><span>Hệ thần kinh và các tuyến nội tiết bắt đầu thay đổi</span></li><li><b>22 phút</b><span>Ba Tâm (Tiêu cực, Tích cực, Trung tính) cân bằng và phối hợp với nhau</span></li><li><b>31 phút</b><span>Tác động đến mọi tế bào và nhịp điệu của cơ thể</span></li><li><b>62 phút</b><span>Phần tiềm thức và phần bạn thể hiện ra ngoài hòa làm một</span></li></ul></div></div></div>
+</section>
+
+<section id="v-huong-dan-su-dung" hidden><div class="band"><div class="in cach"><div class="goi"><h1>Hướng dẫn sử dụng trang web</h1><p>Mỗi mantra có một trang riêng. Dưới đây là các cách để tìm, nghe và hát.</p></div>
+<div class="cap"><h2>Tìm mantra</h2><dl><div><dt>Chưa biết hát bài nào</dt><dd>Mở <a href="#goi-y">Gợi ý hôm nay</a>, chọn tâm trạng của bạn và thực hành một trong ba mantra được gợi ý.</dd></div><div><dt>Đã nhớ tên hoặc một đoạn lời</dt><dd>Gõ vào ô tìm kiếm trong <a href="#thu-vien">Thư viện</a>. Bạn viết “waheguru”, “wahe guru” hay “whaa-hay guroo” đều ra cùng một bài. Tiếng Việt không dấu cũng tìm được.</dd></div><div><dt>Muốn tìm theo nhu cầu</dt><dd>Trong Thư viện, bấm một trong bảy nhóm. Trên điện thoại, vuốt ngang để xem hết các nhóm. Mỗi nhóm có một màu để bạn dễ nhận ra.</dd></div></dl></div>
+<div class="cap"><h2>Nghe và hát theo</h2><dl><div><dt>Nghe nhạc</dt><dd>Mỗi trang mantra có video YouTube và bản nhạc Spotify do những người hát khác nhau thể hiện. Bạn chọn giọng mình thích.</dd></div><div><dt>Nút “Bắt đầu mantra”</dt><dd>Mở màn hình có lời, đồng hồ và 108 hạt. Chọn số phút rồi bấm “Bắt đầu”. Mỗi lần hát xong một lượt, chạm vào vòng hạt để đếm. Chuông sẽ reo khi hết giờ hoặc khi đủ 108 lượt. Màn hình điện thoại sẽ sáng suốt buổi hát.</dd></div><div><dt>Hát cả chuỗi</dt><dd>Trong <a href="#chuoi">Chuỗi mantra</a>, các bài tự chuyển tiếp khi hết giờ.</dd></div></dl></div>
+<div class="cap"><h2>Mở nhanh trên điện thoại</h2><dl><div><dt>iPhone</dt><dd>Mở trang bằng Safari, bấm nút Chia sẻ rồi chọn “Thêm vào Màn hình chính”.</dd></div><div><dt>Android</dt><dd>Mở trang bằng Chrome, bấm nút ba chấm ở góc trên rồi chọn “Thêm vào màn hình chính”.</dd></div></dl></div>
+<div class="cap"><h2>Lưu và học thêm</h2><dl><div><dt>Lưu mantra</dt><dd>Bấm “Lưu mantra” ở trang của bài đó. Tìm lại ở mục “Đã lưu” dưới màn hình điện thoại, hoặc nút “Mantra đã lưu” trong Thư viện. Danh sách này chỉ nằm trên thiết bị bạn đang dùng.</dd></div><div><dt>Bài tập và kriya</dt><dd>Mỗi trang liệt kê những bài tập trong giáo trình có dùng mantra đó.</dd></div><div><dt>Tham khảo thêm</dt><dd>Cuối trang là số trang trong giáo trình tiếng Việt và tiếng Anh.</dd></div></dl></div></div></div></section>
+</main>
+<footer class="band" style="background:#0F3D24;color:#FFFDF6;padding-block:32px"><div class="in"><p>BỤNG Healing. Lưu hành nội bộ</p></div></footer>
+
+<style>
+dialog{border:0;padding:0;width:100%;max-width:none;height:100%;max-height:none;background:var(--hat),radial-gradient(circle at 50% 44%,#fff 0 12%,var(--n,#cde) 46%,#FCFBFA 82%);background-blend-mode:soft-light,normal;color:var(--ink);opacity:0;transition:opacity .28s,overlay .28s allow-discrete,display .28s allow-discrete}dialog[open]{opacity:1}@starting-style{dialog[open]{opacity:0}}
+.hat{min-height:100%;display:grid;grid-template-rows:auto 1fr auto;padding:16px max(4vw,16px) 22px;gap:10px}.hat .tr{display:flex;gap:12px;align-items:center;justify-content:space-between}.hat .tr p{font-weight:500}
+.vong{position:relative;display:grid;place-items:center;border:0;background:none;padding:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.vong svg{width:min(94vw,66vh);height:auto;grid-area:1/1}.vong .loi{grid-area:1/1;font:italic 400 clamp(22px,3.5vh,34px)/1.35 var(--ti);max-width:min(58vw,40vh);white-space:pre-line;text-align:center;color:var(--rung)}.vong .loi.dai{position:static;font-size:clamp(17px,2.4vh,21px);max-width:min(88vw,620px)}
+.vong.d svg{opacity:.32}.hat .du{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:center}.hat select{min-height:48px;border:1.5px solid var(--brand);background:#fff;border-radius:6px;padding:0 12px;font-size:16px}.gio{font:400 30px/1 var(--ti);min-width:92px;text-align:center;font-variant-numeric:tabular-nums}
+@media(max-width:620px){.hat{padding:calc(10px + env(safe-area-inset-top)) 16px calc(14px + env(safe-area-inset-bottom))}.vong svg{width:min(94vw,58dvh)}.vong .loi:not(.dai){font-size:clamp(18px,5.4vw,23px)}.hat .du{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 10px;text-align:center}.hat .du>.nut{grid-column:auto/span 1;padding:0 8px;min-height:52px}.hat .du label .nho{display:none}.hat .du label select{width:100%}.gio{font-size:34px}#hat-chay{grid-column:1/-1!important;order:3;font-size:17px}#hat-lai,#hat-tiep{order:4}#hat-lai{grid-column:1/-1!important}#hat-lai:has(+#hat-tiep:not([hidden])){grid-column:1/span 1!important}#hat-tiep{grid-column:2/span 2!important}#hat-ten{line-height:1.3}}</style>
+<dialog id="hat" aria-labelledby="hat-ten"><div class="hat"><div class="tr"><p id="hat-ten"></p><button class="nut nhe" id="hat-dong">Đóng</button></div>
+<button class="vong" id="vong" aria-label="Chạm để đếm một lần"><svg id="hat-vong" viewBox="0 0 400 400" aria-hidden="true"></svg><span class="loi" id="hat-loi"></span></button>
+<div class="du"><span id="hat-dem" role="status">0 / 108</span><span class="gio" id="hat-gio">11:00</span><label><span class="nho">Hẹn giờ </span><select id="hat-phut"><option value="3">3 phút</option><option value="7">7 phút</option><option selected value="11">11 phút</option><option value="22">22 phút</option><option value="31">31 phút</option><option value="62">62 phút</option></select></label><button class="nut" id="hat-chay">Bắt đầu</button><button class="nut nhe" id="hat-lai">Đếm lại</button><button class="nut nhe" id="hat-tiep" hidden>Bài tiếp theo</button></div></div></dialog>
+
+<script src="data.js"></script><script src="hinh.js"></script>
+<script>{
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const by=Object.fromEntries(M.map(m=>[m.id,m]));
+const ky=i=>`<svg class="ky" viewBox="0 0 200 200" fill-rule="evenodd" aria-hidden="true"><path d="${HINH[i]}"/></svg>`;
+const anh=(i,g,c='')=>`<span class="anh ${c}" style="--m:${NHOM[g].mau};--n:${NHOM[g].nhat}">${ky(i)}</span>`;
+const the=m=>`<a class="the" href="#m-${m.id}">${anh(m.i,m.g)}<div><h3>${E(m.t)}</h3>${m.tk?`<span class="goi-la">${E(m.tk)}</span>`:''}</div><p>${E(m.tom)}</p></a>`;
+// Sóng: mỗi phút một con sóng
+const song=(p,mau)=>{let d='M2 14';for(let i=0;i<p;i++)d+='q4.5 -15 9 0t9 0';return`<svg viewBox="0 0 400 28" style="width:100%;display:block" fill="none" stroke="${mau}" stroke-width="3.4" stroke-linecap="round" role="img" aria-label="${p} phút"><path d="${d}"/></svg>`};
+const tams=ds=>ds.map(([id,ten,i,g])=>`<li><a href="#goi-y-${id}" data-t="${id}" style="--m:${NHOM[g].mau}">${anh(i,g)}<span>${ten}</span></a></li>`).join('');
+
+// Xoắn ốc trang chủ: vẽ một lần từ tâm ra ngoài, đầu nét luôn tròn như đầu cọ
+{const N=1300,V=3.1,P=[],W=[],S=[0];for(let k=0;k<=N;k++){const t=k/N,a=t*V*6.2832+.1,q=8+172*Math.pow(t,.94)+2.2*Math.sin(a*1.31+.6)*t;P.push([200+q*Math.cos(a),200+q*Math.sin(a)]);W.push((9+9*Math.sin(Math.PI*Math.min(1,t*1.03+.02))**.8)*Math.min(1,.66+t*3));if(k)S.push(S[k-1]+Math.hypot(P[k][0]-P[k-1][0],P[k][1]-P[k-1][1]))}
+const X=$('xoan'),f=v=>v[0].toFixed(1)+' '+v[1].toFixed(1);X.setAttribute('viewBox','0 0 400 400');X.innerHTML='<path/>';
+const ve1=s=>{const L=s*S[N],A=[],B=[];for(let k=0;k<=N&&S[k]<=L;k++){const c=P[k],u=P[Math.max(0,k-1)],v=P[Math.min(N,k+1)],l=Math.hypot(v[0]-u[0],v[1]-u[1]),R=W[k],e=Math.max(0,1-Math.min(S[k],L-S[k])/R),w=R*Math.sqrt(1-e*e),x=-(v[1]-u[1])/l*w,y=(v[0]-u[0])/l*w;A.push([c[0]+x,c[1]+y]);B.unshift([c[0]-x,c[1]-y])}
+X.firstChild.setAttribute('d',A.length>1?'M'+A.concat(B).map(f).join('L')+'Z':'')};
+if(matchMedia('(prefers-reduced-motion:reduce)').matches||(location.hash&&location.hash!=='#trang-chu'))ve1(1);
+else{const T=3600;let t0;const em=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2,b=t=>{t0??=t;const x=Math.min(1,Math.max(0,(t-t0-150)/T));ve1(em(x));x<1&&requestAnimationFrame(b)};requestAnimationFrame(b)}}
+for(const a of $('thanh').children)a.insertAdjacentHTML('afterbegin',`<svg viewBox="0 0 200 200" fill-rule="evenodd" aria-hidden="true"><path d="${HINH[a.dataset.i]}"/></svg>`);
+// Bấm lại mục đang mở thì về đầu trang; ở Thư viện thì xóa luôn chữ đang tìm
+$('thanh').onclick=e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash){e.preventDefault();if(a.hash==='#thu-vien'&&$('q').value){$('q').value='';ve()}scrollTo({top:0,behavior:'smooth'})}};
+$('nhom').innerHTML=NHOM.map((n,g)=>`<li><a href="#nhu-cau-${n.id}">${anh(n.i,g)}<b>${n.ten}</b><span>${n.mo}</span></a></li>`).join('');
+{const q=matchMedia('(max-width:760px)'),f=()=>{for(const d of document.querySelectorAll('.hoi details')){d.open=!q.matches;d.firstChild.tabIndex=q.matches?0:-1}};f();q.onchange=f}
+$('tam-home').innerHTML=$('tam').innerHTML=tams(TAMTRANG);
+$('song-home').innerHTML=CHUOI[0].bai.map(([id,p])=>`<div style="margin-bottom:10px"><span>${E(by[id].t)}</span>${song(p,NHOM[by[id].g].mau)}</div>`).join('');
+$('chon').innerHTML='<button data-g="" aria-pressed="true">Tất cả</button>'+NHOM.map((n,g)=>`<button data-g="${g}" style="--m:${n.mau}" aria-pressed="false">${n.ten}</button>`).join('')+'<button data-g="luu" aria-pressed="false">Mantra đã lưu</button>';
+
+// Tìm: bỏ dấu, gộp các cách viết (whaa-hay guroo = wahe guru = waheguru)
+const nd=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+const am=s=>nd(s).replace(/[^a-z0-9]/g,'').replace(/mool/g,'mul').replace(/sach/g,'such').replace(/prasa/g,'parsa').replace(/wh/g,'w').replace(/aa+/g,'a').replace(/ee/g,'i').replace(/oo/g,'u').replace(/ay|ai|ey/g,'e').replace(/ang/g,'ung').replace(/(.)\1+/g,'$1');
+for(const m of M){for(const k of['tk','a','l','n','c','k','o'])m[k]=m[k]||'';m._a=am([m.t,m.tk,m.a,m.l].join(' '));m._v=nd([m.t,m.tk,m.a,m.tom,m.n,m.c,m.o,NHOM[m.g].ten,m.tre?'trẻ em thiếu nhi bé':'',(m.bt||[]).map(b=>BAI[b][0]).join(' '),TAMTRANG.filter(t=>t[4].includes(m.id)).map(t=>t[1]).join(' ')].join(' '))}
+let luu=[];try{luu=JSON.parse(localStorage.getItem('mantra-luu'))||[]}catch{}
+let g='';
+const it=matchMedia('(prefers-reduced-motion:reduce)');
+const chuyen=f=>document.startViewTransition&&!it.matches&&!document.hidden?(t=>(t.ready.catch(()=>{}),t))(document.startViewTransition(f)):(f(),null);
+const ve=()=>{const q=$('q').value.trim(),a=am(q),v=nd(q);const r=M.filter(m=>(g===''||(g==='luu'?luu.includes(m.id):m.g==g))&&(!q||(a.length>1&&m._a.includes(a))||m._v.includes(v)));
+ if(q)r.sort((x,y)=>am(y.t).startsWith(a)-am(x.t).startsWith(a)||am(y.t+y.tk+y.a).includes(a)-am(x.t+x.tk+x.a).includes(a));
+ $('luoi').innerHTML=r.map(the).join('');$('dem').textContent=r.length+' mantra';$('trong').hidden=r.length>0;
+ $('trong-t').textContent=g==='luu'&&!q?'Bạn chưa lưu mantra nào. Mở một mantra rồi bấm “Lưu mantra”.':`Không thấy mantra nào khớp${q?' với “'+q+'”':''}. Thử gõ ngắn hơn, ví dụ “guru” hoặc “sợ”.`;
+ for(const b of $('chon').children){const c=b.dataset.g===String(g);b.setAttribute('aria-pressed',c);if(c)requestAnimationFrame(()=>{const p=$('chon');p.scrollTo({left:b.offsetLeft-p.offsetLeft-(p.clientWidth-b.offsetWidth)/2,behavior:'smooth'})})}
+ $('tv-ten').textContent=g==='luu'?'Mantra đã lưu':'Thư viện mantra'};
+const thay=h=>{try{history.replaceState(history.state,'','#'+h)}catch{}};
+$('q').oninput=ve;$('q').onkeydown=e=>{if(e.key==='Enter')$('q').blur()};$('chon').onclick=e=>{const b=e.target.closest('button');if(b)chuyen(()=>{g=b.dataset.g;ve();thay(g===''?'thu-vien':g==='luu'?'da-luu':'nhu-cau-'+NHOM[g].id);cu_h=location.hash.slice(1);dauday()})};
+const dauday=()=>{for(const a of $('thanh').children)if(a.hash==='#da-luu'||a.hash==='#thu-vien')(g==='luu')===(a.hash==='#da-luu')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')};
+$('xoa-loc').onclick=()=>chuyen(()=>{g='';$('q').value='';ve();thay('thu-vien')});
+let timmoi='';$('f-tim').onsubmit=e=>{e.preventDefault();timmoi=$('q-home').value;$('q-home').blur();location.hash='thu-vien'};
+
+// Nghe: trang chạy trên tên miền riêng thì phát ngay tại chỗ; bản xem trong Claude chặn khung nhúng nên mở YouTube ở thẻ mới
+const NHUNG=/^https?:$/.test(location.protocol)&&!/claude|anthropic/.test(location.hostname+' '+document.referrer),KHONGNHUNG=['NyxGPEhoXsk'];
+const yt=v=>'https://www.youtube.com/watch?v='+v;
+const vid=([v,ten],m)=>{const n=NHUNG&&!KHONGNHUNG.includes(v),nut='<svg viewBox="0 0 58 58" aria-hidden="true"><circle cx="29" cy="29" r="29" fill="#FFFDF6"/><path d="M23 18.5v21l17-10.5z" fill="#0F4A2A"/></svg>';
+ return`<li><div class="khung">${n?`<img src="https://i.ytimg.com/vi/${v}/hqdefault.jpg" alt="" loading="lazy" width="480" height="270"><button class="play" data-v="${v}" aria-label="Phát ${E(m.t)}, ${E(ten)}">${nut}</button>`:`<a class="play" href="${yt(v)}" target="_blank" rel="noopener" aria-label="Mở ${E(m.t)}, ${E(ten)} trên YouTube">${nut}</a>`}</div><p>${E(ten)}</p></li>`};
+document.addEventListener('click',e=>{const b=e.target.closest('button.play');if(b)b.parentNode.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.v}?autoplay=1&rel=0" title="${b.getAttribute('aria-label')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`});
+
+const SACH={C:['Sách Cam','#E8792B'],D:['Sách Xanh Dương','#2F6FB5'],T:['Sách Tím','#7E4AA8']},cu=k=>`<i class="mau" style="background:${SACH[k][1]}"></i>${SACH[k][0]}`;
+const bang=r=>`<table class="tk"><thead><tr><th scope="col">Nội dung</th><th scope="col">Giáo trình tiếng Việt</th><th scope="col">Giáo trình tiếng Anh</th></tr></thead><tbody>${r.map(([a,k,v,b,p])=>`<tr><th scope="row">${E(a)}</th><td>${cu(k)}, trang ${v}</td><td>${b}, trang ${p}</td></tr>`).join('')}</tbody></table>`;
+const doan=(h,t)=>{if(!t)return'';const l=t.split('\n');return`<div><h2 class="nhan">${h}</h2>${l.map(x=>{const k=l.length>2&&x.match(/^([^:.]{2,40}): (.+)$/);return`<p>${k?`<b>${E(k[1])}</b>: ${E(k[2])}`:E(x)}</p>`}).join('')}</div>`};
+const gon=t=>{const c=t.replace(/\n/g,' ').match(/[^.!?]+[.!?]+”?/g)||[t];let s=c[0];for(const x of c.slice(1)){if((s+x).length>150)break;s+=x}return s.trim()};
+const trangM=m=>{const n=NHOM[m.g],trong=CHUOI.filter(c=>c.bai.some(b=>b[0]===m.id)),nhom=M.filter(x=>x.g===m.g),vt=nhom.indexOf(m),cung=[1,2,3,4].map(i=>nhom[(vt+i)%nhom.length]),bt=(m.bt||[]).map(b=>BAI[b]),y=m.yt||[],s=m.sp||[];
+const r=[];if(m.vn)r.push(['Lời và ý nghĩa mantra','C',m.vn,'Textbook',m.en]);for(const b of bt)r.push([b[0],b[1],b[2],'Yoga Manual',b[3]]);
+$('v-mantra').innerHTML=`<div class="band dau" style="--n:${n.nhat}"><div class="in"><div class="chu"><h1>${E(m.t)}</h1><p>${E(m.tom)}</p>${m.tk||m.a?`<p class="goi-la">${E([m.tk,...m.a.split('; ')].filter(Boolean).join(', '))}</p>`:''}<div class="hd"><button class="nut" id="mo-hat">Bắt đầu mantra</button>${y.length||s.length?`<button class="nut nhe" id="di-nghe">Nghe nhạc</button>`:''}<button class="nut nhe" id="nut-luu"></button></div></div>${anh(m.i,m.g,'dang')}</div></div>
+<div class="band" style="padding-top:24px"><div class="in than"><div><p class="loi1" lang="pa-Latn">${E(m.l)}</p><div class="doan">${doan('Ý nghĩa',m.n)}${doan('Công dụng',m.c)}${doan('Lưu ý khi hát',m.k)}${doan('Nguồn gốc',m.o)}${doan('Loại mantra',m.y)}</div></div>
+<div class="phai">${bt.length?`<div><h2 class="nhan">Bài tập và kriya dùng mantra này</h2><ul class="bai">${bt.map(b=>`<li>${E(b[0])}</li>`).join('')}</ul></div>`:''}${trong.length?`<div><h2 class="nhan">Có trong chuỗi</h2><ul class="bai">${trong.map(c=>`<li><a href="#chuoi-${c.id}">${c.ten}</a></li>`).join('')}</ul></div>`:''}</div></div></div>
+${y.length||s.length?`<div class="band nghe" id="nghe" style="--m:${n.mau};--n:${n.nhat}"><div class="in"><h2>Nghe và hát theo</h2>${y.length?`<div><h3>YouTube</h3><ul class="vd">${y.map(v=>vid(v,m)).join('')}</ul></div>`:''}${s.length?`<div><h3>Spotify</h3><ul class="sp">${s.map(([i,t])=>`<li><a href="https://open.spotify.com/track/${i}" target="_blank" rel="noopener">${E(t)}</a></li>`).join('')}</ul></div>`:''}</div></div>`:''}
+<div class="band nghe"><div class="in"><h2>Tham khảo thêm</h2><div>${bang(r)}${m.lk?`<br>${m.lk.map(([t,u])=>`<p><a href="${u}" target="_blank" rel="noopener">${E(t)}</a></p>`).join('')}`:''}</div></div></div>
+<div class="band nghe"><div class="in"><h2>Mantra cùng nhóm “${n.ten}”</h2><div class="luoi">${cung.map(the).join('')}</div></div></div>`;
+if($('di-nghe'))$('di-nghe').onclick=()=>$('nghe').scrollIntoView({behavior:it.matches?'auto':'smooth'});$('mo-hat').onclick=()=>mo([[m.id,11]]);const nl=()=>{const c=luu.includes(m.id);$('nut-luu').textContent=c?'Đã lưu mantra':'Lưu mantra';$('nut-luu').setAttribute('aria-pressed',c)};nl();
+$('nut-luu').onclick=()=>{luu=luu.includes(m.id)?luu.filter(x=>x!==m.id):[...luu,m.id];try{localStorage.setItem('mantra-luu',JSON.stringify(luu))}catch{}nl()}};
+
+const HC={sadhana:'mat-troi','bao-binh':'song','tre-em':'mua-vui','nen-tang':'cay-doi'};
+const trangC=c=>{const tong=c.bai.reduce((a,b)=>a+b[1],0);$('v-chuoi').innerHTML=`<div class="band dau" style="--n:${NHOM[c.g].nhat}"><div class="in"><div class="chu"><h1>${c.ten}</h1><p>${c.mo}</p><div class="hd"><button class="nut" id="mo-chuoi">${tong?`Hát cả chuỗi, ${tong} phút`:'Bắt đầu mantra'}</button></div></div>${anh(HC[c.id],c.g,'dang')}</div></div>
+<div class="band" style="padding-top:24px"><div class="in"><ol class="ds">${c.bai.map(([id,p,gc,gt],i)=>{const m=by[id];if(gt)return`<li><b>${i+1}</b>${anh(m.i,m.g)}<div><p class="kinh">${E(gc)}</p><a href="#m-${id}">${E(m.t)}</a></div><p>${E(gt)}</p></li>`;return`<li><b>${i+1}</b>${anh(m.i,m.g)}<div><a class="ten" href="#m-${id}">${E(m.t)}</a>${gc?`<p>${gc}</p>`:''}</div>${p?`<div>${song(p,NHOM[m.g].mau)}<span class="nho">${p} phút</span></div>`:`<p class="nho">${E(m.tom)}</p>`}</li>`}).join('')}</ol>${c.id==='sadhana'?'<br><p>Bạn cũng có thể nghe trọn chuỗi trong <a href="https://open.spotify.com/playlist/7FGwKgfGBJuqmnYxE9pNzf" target="_blank" rel="noopener">danh sách phát Aquarian Sadhana của 3HO trên Spotify</a>.</p>':''}</div></div>
+<div class="band nghe"><div class="in"><h2>Tham khảo thêm</h2><div>${bang(c.bt?c.bt.map(b=>[BAI[b][0],BAI[b][1],BAI[b][2],'Yoga Manual',BAI[b][3]]):[c.vn?[c.ten,'C',c.vn,'Textbook',c.en]:[BAI.treem[0],'T',c.vn_t,'Yoga Manual',c.en_m]])}${c.link?`<br><p>Bài viết của 3HO: <a href="${c.link}" target="_blank" rel="noopener">The Five Sutras of the Aquarian Age</a></p>`:''}</div></div></div>`;$('mo-chuoi').onclick=()=>mo(c.bai.map(b=>[b[0],b[1]||11]))};
+const cacC=()=>{$('v-chuoi').innerHTML=`<div class="band"><div class="in" style="display:grid;gap:36px"><h1>Chuỗi mantra</h1><ol class="ds ko">${CHUOI.map(c=>`<li>${anh(HC[c.id],c.g)}<div><a class="ten" href="#chuoi-${c.id}">${c.ten}</a><p class="nho">${c.bai.length} mantra</p></div><p>${c.mo}</p></li>`).join('')}</ol><h2>Theo nhu cầu</h2><ol class="ds ko">${NHOM.map((n,i)=>`<li>${anh(n.i,i)}<div><a class="ten" href="#nhu-cau-${n.id}">${n.ten}</a><p class="nho">${M.filter(m=>m.g===i).length} mantra</p></div><p>${n.mo}</p></li>`).join('')}</ol></div></div>`};
+
+const goiy=id=>{const t=TAMTRANG.find(t=>t[0]===id);$('kq').hidden=!t;for(const a of $('tam').querySelectorAll('a'))a.dataset.t===id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(!t)return;
+ $('kq').innerHTML=`<h2>${t[1]}</h2><ol>${t[4].map(x=>by[x]).map(m=>`<li><a href="#m-${m.id}">${anh(m.i,m.g)}<h3>${E(m.t)}</h3><p>${E(gon(m.c))}</p></a></li>`).join('')}</ol>${['buon','co-don','lo-lang'].includes(id)?'<p class="nho">Nếu cảm giác này kéo dài hoặc quá sức với bạn, hãy nói với một người bạn tin tưởng hoặc tìm đến chuyên gia tâm lý.</p>':''}`};
+
+// Chế độ mantra: 108 hạt trên đường xoắn ốc, đủ bảy màu
+let hang=[],vt=0,dem=0,con=660,chay=0,ac;const D=$('hat'),mmss=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+const mauH=i=>NHOM[Math.min(6,Math.floor(i/108*7))].mau;
+$('hat-vong').innerHTML=[...Array(108)].map((_,i)=>{const q=190*(.66+.34*i/107),b=i/108*2*6.2832-1.57;return`<circle cx="${(200+q*Math.cos(b)).toFixed(1)}" cy="${(200+q*Math.sin(b)).toFixed(1)}" r="${(3.6+i/108*2).toFixed(1)}"/>`}).join('');
+const veH=()=>{[...$('hat-vong').children].forEach((c,i)=>{c.setAttribute('fill',i<dem?mauH(i):'#fff');c.setAttribute('stroke',i<dem?mauH(i):'#8B9A90')});$('hat-dem').textContent=dem+' / 108'};
+const chuong=()=>{if(!ac)return;[432,648,864].forEach((f,i)=>{const o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime;o.frequency.value=f;v.gain.setValueAtTime(.13/(i+1),t);v.gain.exponentialRampToValueAtTime(.0004,t+4);o.connect(v).connect(ac.destination);o.start(t);o.stop(t+4)})};
+let khoaM;const sang=async()=>{try{if(chay&&!document.hidden)khoaM=await navigator.wakeLock.request('screen')}catch{}};document.addEventListener('visibilitychange',sang);const dung=()=>{try{khoaM?.release();khoaM=null}catch{}clearInterval(chay);chay=0;$('hat-chay').textContent=con>0?'Bắt đầu':'Hát lại'};
+const nap=()=>{const[id,p]=hang[vt],m=by[id],dai=m.l.split('\n').length>4||m.l.length>120;D.style.setProperty('--n',NHOM[m.g].nhat);$('hat-ten').textContent=(hang.length>1?`${vt+1}/${hang.length}  `:'')+m.t;$('hat-loi').textContent=m.l;$('hat-loi').classList.toggle('dai',dai);$('vong').classList.toggle('d',dai);con=p*60;if(![...$('hat-phut').options].some(o=>o.value==p))$('hat-phut').add(new Option(p+" phút",p));$('hat-phut').value=p;$('hat-gio').textContent=mmss(con);dem=0;veH();$('hat-tiep').hidden=vt>=hang.length-1};
+const batdau=()=>{if(con<=0)con=$('hat-phut').value*60;let het=Date.now()+con*1e3;$('hat-chay').textContent='Tạm dừng';chay=setInterval(()=>{con=Math.max(0,Math.round((het-Date.now())/1e3));$('hat-gio').textContent=mmss(con);if(!con){chuong();dung();if(vt<hang.length-1){vt++;nap();batdau()}}},250);sang()};
+const mo=h=>{hang=h;vt=0;dung();nap();$('hat-chay').textContent='Bắt đầu';D.showModal()};
+$('hat-chay').onclick=()=>{try{ac=ac||new(window.AudioContext||webkitAudioContext)();ac.resume()}catch{}chay?dung():batdau()};
+$('vong').onclick=()=>{dem=dem>=108?1:dem+1;veH();try{navigator.vibrate?.(dem===108?[60,60,60]:10)}catch{}if(dem===108)chuong()};$('hat-lai').onclick=()=>{dem=0;veH()};
+$('hat-phut').onchange=()=>{const r=chay;dung();con=$('hat-phut').value*60;$('hat-gio').textContent=mmss(con);if(r)batdau()};
+$('hat-tiep').onclick=()=>{const r=chay;dung();vt++;nap();if(r)batdau()};$('hat-dong').onclick=()=>D.close();D.onclose=dung;
+
+// Chuyển trang: hình của thẻ được bấm lớn dần thành hình của trang mantra; quay lại thì về đúng chỗ đang xem
+let khoa=0,dem_k=0,cu_h='';const cho={};try{history.scrollRestoration='manual';history.replaceState({k:0},'')}catch{}
+addEventListener('scroll',()=>{if(!dangdoi)cho[khoa]=scrollY},{passive:true});let dangdoi=false;
+const tim_the=id=>{if(!id)return;const vh=innerHeight;return[...document.querySelectorAll(`main>section:not([hidden]) a[href="#m-${id}"] .anh,main>section:not([hidden]) li:has(a[href="#m-${id}"]) .anh`)].find(e=>{const r=e.getBoundingClientRect();return r.bottom>0&&r.top<vh&&r.width})};
+const NAV={mantra:'thu-vien'};
+const veT=(h,lui,tk)=>{let v='trang-chu',ten='Thư viện Mantra';
+ if(h.startsWith('m-')&&by[h.slice(2)]){v='mantra';trangM(by[h.slice(2)]);ten=by[h.slice(2)].t}
+ else if(h.startsWith('chuoi')){v='chuoi';const c=CHUOI.find(c=>'chuoi-'+c.id===h);c?trangC(c):cacC();ten=c?c.ten:'Chuỗi mantra'}
+ else if(h.startsWith('goi-y')){v='goi-y';goiy(h.slice(6));ten='Gợi ý hôm nay'}
+ else if(h==='thu-vien'||h==='da-luu'||h.startsWith('nhu-cau-')){v='thu-vien';const i=NHOM.findIndex(n=>'nhu-cau-'+n.id===h);g=h==='da-luu'?'luu':i<0?'':String(i);if(!lui)$('q').value=tk;ve()}
+ else if(h==='huong-dan-mantra'||h==='huong-dan-su-dung'){v=h;ten=h==='huong-dan-mantra'?'Hướng dẫn mantra':'Hướng dẫn sử dụng'}
+ for(const s of $('main').children)if(s.tagName==='SECTION')s.hidden=s.id!=='v-'+v;
+ for(const a of[...$('nav').children,...$('thanh').children])a.hash==='#'+(h==='da-luu'&&a.parentNode.id==='thanh'?h:NAV[v]||v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+ $('nav').classList.remove('mo');$('menu').setAttribute('aria-expanded',false);if(D.open)D.close();document.title=ten;return v};
+const di=(lui,k)=>{const h=location.hash.slice(1)||'trang-chu';if(h===cu_h)return;const tu=cu_h,tk=timmoi;timmoi='';cu_h=h;dangdoi=true;
+ const idM=h.startsWith('m-')?h.slice(2):'',idC=tu.startsWith('m-')?tu.slice(2):'',nguon=tim_the(idM);
+ if(nguon){for(const e of document.querySelectorAll('.dang'))e.classList.remove('dang');nguon.style.viewTransitionName='anh'}
+ const f=()=>{const v=veT(h,lui,tk);khoa=k;
+  if(h.startsWith('goi-y-')&&!lui&&(tu.startsWith('goi-y')||innerWidth<=860||tu==='trang-chu')){if(!tu.startsWith('goi-y'))scrollTo(0,0);$('kq').scrollIntoView({block:'nearest'});if(innerWidth<=860)$('kq').scrollIntoView()}
+  else scrollTo(0,lui?cho[k]||0:0);
+  const dich=!idM&&tim_the(idC);if(dich){dich.style.viewTransitionName='anh';dich.dataset.vt=1}};
+ const xong=()=>{dangdoi=false;for(const e of document.querySelectorAll('[data-vt]')){e.style.viewTransitionName='';delete e.dataset.vt}};
+ const t=tu?chuyen(f):(f(),null);t?t.finished.then(xong,xong):xong()};
+addEventListener('popstate',e=>{if(e.state&&'k'in e.state)di(true,e.state.k);else{const k=++dem_k;try{history.replaceState({k},'')}catch{}di(false,k)}});
+addEventListener('hashchange',()=>di(false,++dem_k));
+$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('mo'));
+$('nav').onclick=e=>{if(e.target.closest('a')){$('nav').classList.remove('mo');$('menu').setAttribute('aria-expanded',false)}};
+di(false,0);
+}</script>
+</body></html>

@@ -68,17 +68,19 @@ header{padding-block:6px}header img{width:95px;height:42px}
 
 <section id="v-trang-chu">
 <style>
-.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(660px,80vh);align-items:center}
+.hero{--h:min(660px,80vh);position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:var(--h);align-items:center}
 .hero .chu{padding:48px 0 56px var(--le);position:relative;z-index:1;display:grid;gap:22px;justify-items:start}
 .hao{position:relative;align-self:stretch;min-height:420px}
-.hao i{position:absolute;left:46%;top:50%;width:max(118%,760px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:var(--hat),radial-gradient(circle closest-side,#F4938C 0 10%,#F0A06B 22%,#F3C465 33%,#93C998 46%,#86C5E3 58%,#949EDF 69%,#CBA8DD 80%,#FCFBFA 100%);background-blend-mode:soft-light,normal;mask:radial-gradient(circle closest-side,#000 72%,transparent)}
-.hao svg{position:absolute;left:46%;top:50%;width:max(76%,480px);translate:-50% -50%;fill:var(--kem);overflow:visible}
+.hao i{position:absolute;left:min(46%,380px);top:50%;width:calc(max(var(--h),440px)*1.16);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:var(--hat),radial-gradient(circle closest-side,#F4938C 0 10%,#F0A06B 22%,#F3C465 33%,#93C998 46%,#86C5E3 58%,#949EDF 69%,#CBA8DD 80%,#FCFBFA 100%);background-blend-mode:soft-light,normal;mask:radial-gradient(circle closest-side,#000 72%,transparent)}
+.hao svg{position:absolute;left:min(46%,380px);top:50%;width:min(80%,calc(max(var(--h),440px)*.8));translate:-50% -50%;fill:var(--kem);overflow:visible}
 /* Xoắn ốc được vẽ một lần, từ tâm ra ngoài, theo đúng đường đi của nét; hào quang nở ra cùng lúc */
 .hao i{animation:no 3.2s cubic-bezier(.2,.6,.2,1) both}
 @keyframes no{from{opacity:.25;scale:.78}}
 .tim{display:flex;width:100%;max-width:520px;border-bottom:2px solid var(--rung)}.tim input{flex:1;border:0;background:none;padding:14px 0;font-size:18px;outline-offset:6px}.tim input::placeholder{color:var(--soft);opacity:1}
 .tim button{border:0;background:none;padding:0 4px 0 16px;font-weight:600;color:var(--brand)}
-@media(max-width:760px){.hero{min-height:0;display:flex;flex-direction:column}.hao{height:220px;min-height:0;flex:none;overflow:hidden;order:-1;width:100%;mask:linear-gradient(#000 78%,transparent)}.hao i{width:480px;top:47%;left:60%}.hao svg{width:206px;top:47%;left:60%}.hero .chu{padding:14px 18px 34px;width:100%;gap:16px}}
+@media(max-width:760px){.hero{min-height:0;display:flex;flex-direction:column}.hao{height:272px;min-height:0;flex:none;order:-1;width:100%}.hao i{width:310px;top:50%;left:50%}.hao svg{width:196px;top:50%;left:50%}.hero .chu{padding:6px 18px 36px;width:100%;gap:16px;justify-items:center;text-align:center}
+/* Trên điện thoại: tiêu đề trang và tiêu đề các mục ở trang chủ căn giữa, phần đọc dài vẫn căn trái */
+.hero .tim{text-align:left}#v-trang-chu .band h2,.goi,#tv-ten,#v-chuoi .in>h1,.kq>h2{text-align:center}#v-trang-chu .band .chu{justify-items:center;text-align:center}}
 </style>
 <div class="hero"><div class="chu"><h1>Thư viện mantra của cộng đồng BỤNG Healing</h1>
 <p>Tìm lời, ý nghĩa và công dụng của từng mantra trong giáo trình Kundalini Yoga, rồi hát cùng nhau.</p>
@@ -151,9 +153,9 @@ header{padding-block:6px}header img{width:95px;height:42px}
 .khung iframe,.khung img,.play{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}.play{background:none;padding:0;display:grid;place-items:center;transition:scale .18s var(--em)}
 .play svg{width:58px;height:58px;position:relative;transition:scale .3s var(--em)}.play:hover svg{scale:1.1}.vd p{margin-top:8px;color:var(--nau);font-weight:500}
 .sp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 20px;list-style:none;margin:0;padding:0}.sp a{display:flex;align-items:center;min-height:54px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;font-weight:500}.sp a:hover{text-decoration:underline}
-@media(max-width:760px){.dau .in,.than{grid-template-columns:minmax(0,1fr)}.dau .in{gap:18px}.dau .anh{order:-1;justify-self:start;width:112px}.sp{grid-template-columns:minmax(0,1fr)}.sp a{margin-top:-1px}
-.dau{padding-top:26px;padding-bottom:22px}.dau .chu{gap:12px;justify-items:stretch}.hd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.hd .nut:first-child{grid-column:1/-1;min-height:52px}.hd .nut{padding:0 10px}.hd .nut:last-child:nth-child(2){grid-column:1/-1}
-.than{gap:34px}.loi1{font-size:24px;margin-bottom:28px}
+@media(max-width:760px){.dau .in,.than{grid-template-columns:minmax(0,1fr)}.dau .in{gap:18px}.dau .anh{order:-1;justify-self:center;width:120px}.sp{grid-template-columns:minmax(0,1fr)}.sp a{margin-top:-1px}
+.dau{padding-top:26px;padding-bottom:22px}.dau .chu{gap:12px;justify-items:stretch;text-align:center}.hd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.hd .nut:first-child{grid-column:1/-1;min-height:52px}.hd .nut{padding:0 10px}.hd .nut:last-child:nth-child(2){grid-column:1/-1}
+.than{gap:34px}.loi1{font-size:24px;margin-bottom:28px;text-align:center}
 .vd{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:86%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:18px;margin:0 -18px;padding:0 18px;scrollbar-width:none;overscroll-behavior-x:contain}.vd::-webkit-scrollbar{display:none}.vd li{scroll-snap-align:start}.vd li:only-child{width:calc(100vw - 36px)}}
 #di-nghe{display:none}#nghe{scroll-margin-top:60px}@media(max-width:760px){#di-nghe{display:inline-flex}}
 .tk{width:100%;border-collapse:collapse;margin-top:0}.tk th{text-align:left;font-weight:600;color:var(--nau)}.tk th,.tk td{padding:11px 20px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}.tk tbody th{font-weight:400;color:var(--ink);width:40%}
@@ -205,9 +207,9 @@ const tams=ds=>ds.map(([id,ten,i,g])=>`<li><a href="#goi-y-${id}" data-t="${id}"
 
 // Xoắn ốc trang chủ: vẽ một lần từ tâm ra ngoài, đầu nét luôn tròn như đầu cọ
 {const N=1300,V=3.1,P=[],W=[],S=[0];for(let k=0;k<=N;k++){const t=k/N,a=t*V*6.2832+.1,q=8+172*Math.pow(t,.94)+2.2*Math.sin(a*1.31+.6)*t;P.push([200+q*Math.cos(a),200+q*Math.sin(a)]);W.push((9+9*Math.sin(Math.PI*Math.min(1,t*1.03+.02))**.8)*Math.min(1,.66+t*3));if(k)S.push(S[k-1]+Math.hypot(P[k][0]-P[k-1][0],P[k][1]-P[k-1][1]))}
-const X=$('xoan'),f=v=>v[0].toFixed(1)+' '+v[1].toFixed(1);X.setAttribute('viewBox','0 0 400 400');X.innerHTML='<path/>';
+const X=$('xoan'),f=v=>v[0].toFixed(1)+' '+v[1].toFixed(1);X.setAttribute('viewBox','0 0 400 400');X.innerHTML='<path/><circle/>';
 const ve1=s=>{const L=s*S[N],A=[],B=[];for(let k=0;k<=N&&S[k]<=L;k++){const c=P[k],u=P[Math.max(0,k-1)],v=P[Math.min(N,k+1)],l=Math.hypot(v[0]-u[0],v[1]-u[1]),R=W[k],e=Math.max(0,1-Math.min(S[k],L-S[k])/R),w=R*Math.sqrt(1-e*e),x=-(v[1]-u[1])/l*w,y=(v[0]-u[0])/l*w;A.push([c[0]+x,c[1]+y]);B.unshift([c[0]-x,c[1]-y])}
-X.firstChild.setAttribute('d',A.length>1?'M'+A.concat(B).map(f).join('L')+'Z':'')};
+X.firstChild.setAttribute('d',A.length>1?'M'+A.concat(B).map(f).join('L')+'Z':'');let j=0;while(j<N&&S[j]<L-W[j])j++;const o=X.lastChild;o.setAttribute('cx',P[j][0]);o.setAttribute('cy',P[j][1]);o.setAttribute('r',L>W[0]?W[j]*.99:0)};
 if(matchMedia('(prefers-reduced-motion:reduce)').matches||(location.hash&&location.hash!=='#trang-chu'))ve1(1);
 else{const T=3600;let t0;const em=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2,b=t=>{t0??=t;const x=Math.min(1,Math.max(0,(t-t0-150)/T));ve1(em(x));x<1&&requestAnimationFrame(b)};requestAnimationFrame(b)}}
 for(const a of $('thanh').children)a.insertAdjacentHTML('afterbegin',`<svg viewBox="0 0 200 200" fill-rule="evenodd" aria-hidden="true"><path d="${HINH[a.dataset.i]}"/></svg>`);
